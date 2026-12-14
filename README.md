@@ -1,4 +1,4 @@
-![Profile views](https://gpvc.arturio.dev/alpemrecan)
+
 ## Merhaba 👋
 ### Ben Alp
 
