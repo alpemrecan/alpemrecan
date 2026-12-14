@@ -8,13 +8,9 @@ Mühendislik tecrübemi **yapay zekâ** ile birleştirerek tasarımdan üretime 
 
 ### 🛠 Teknolojiler & Araçlar
 
-<img src="https://img.shields.io/badge/C%23-white?style=for-the-badge&logo=c-sharp&logoColor=purple"></img>
-<img src="https://img.shields.io/badge/Java-white?style=for-the-badge&logo=java&logoColor=yellow"></img>
-<img src="https://img.shields.io/badge/Spring-white?style=for-the-badge&logo=spring&logoColor=black%22%3E"></img>
-<img src="https://img.shields.io/badge/Microsoft_SQL_Server-white?style=for-the-badge&logo=microsoft-sql-server&logoColor=F7DF1E"></img>
-<img src="https://img.shields.io/badge/HTML5-white?style=for-the-badge&logo=html5&logoColor=orange"></img>
-<img src="https://img.shields.io/badge/JavaScript-white?style=for-the-badge&logo=javascript&logoColor=F7DF1E"></img>
-<img src="https://img.shields.io/badge/GitHub-white?style=for-the-badge&logo=github&logoColor=black"></img>
+<img src="https://img.shields.io/badge/SolidWorks-white?style=for-the-badge&logo=dassaultsystemes&logoColor=red"></img>
+<img src="https://img.shields.io/badge/AutoCAD-white?style=for-the-badge&logo=autodesk&logoColor=red"></img>
+<img src="https://img.shields.io/badge/Claude-white?style=for-the-badge&logo=claude&logoColor=D97757"></img>
 
 - 🌱 Şu anda yapay zekâ ile tasarım ve imalat süreçlerini geliştirmeyi öğreniyorum
 - 📫 Bana ulaşın: alpemre.can@gmail.com
